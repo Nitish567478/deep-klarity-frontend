@@ -1,48 +1,107 @@
 .history-container {
-  background: #fff;
-  padding: 16px;
-  border-radius: 8px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
 }
 
 .history-title {
-  font-weight: 600;
-  margin-bottom: 8px;
-  font-size: 18px;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-align: center;
+  color: #2c3e50;
 }
 
 .history-table {
   width: 100%;
   border-collapse: collapse;
+  table-layout: auto;
+  font-size: 0.95rem;
+}
+
+.history-table thead {
+  background-color: #3498db;
+  color: #fff;
   text-align: left;
 }
 
-.history-table th,
+.history-table th, 
 .history-table td {
-  padding: 8px;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #e0e0e0;
 }
 
-.history-table th {
-  background-color: #f4f4f4;
+.history-table tbody tr {
+  transition: background-color 0.3s, transform 0.2s;
 }
 
-.history-table tr {
-  border-top: 1px solid #ddd;
+.history-table tbody tr:hover {
+  background-color: #f0f8ff;
+  transform: translateX(2px);
 }
 
-.history-table tr:hover {
-  background-color: #f9f9f9;
+.history-table td {
+  vertical-align: middle;
 }
 
 .view-button {
-  background: none;
+  padding: 0.35rem 0.75rem;
+  background-color: #2980b9;
+  color: #fff;
   border: none;
-  color: #007bff;
-  text-decoration: underline;
+  border-radius: 6px;
+  font-weight: 600;
   cursor: pointer;
-  padding: 0;
+  transition: background-color 0.3s, transform 0.2s;
 }
 
 .view-button:hover {
-  color: #0056b3;
+  background-color: #1f618d;
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .history-table thead {
+    display: none;
+  }
+
+  .history-table, 
+  .history-table tbody, 
+  .history-table tr, 
+  .history-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .history-table tr {
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 1rem;
+  }
+
+  .history-table td {
+    text-align: right;
+    padding-left: 50%;
+    position: relative;
+  }
+
+  .history-table td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 1rem;
+    width: calc(50% - 2rem);
+    font-weight: 600;
+    text-align: left;
+    color: #555;
+  }
+
+  .view-button {
+    width: 100%;
+    margin-top: 0.5rem;
+  }
 }

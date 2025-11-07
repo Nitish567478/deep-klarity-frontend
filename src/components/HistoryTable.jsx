@@ -3,6 +3,10 @@ import './HistoryTable.css';
 
 export default function HistoryTable({ rows, onSelect }) {
   if (!rows) return null;
+
+  // Sort rows ascending by ID
+  const sortedRows = [...rows].sort((a, b) => a.id - b.id);
+
   return (
     <div className="history-container">
       <h3 className="history-title">History</h3>
@@ -16,7 +20,7 @@ export default function HistoryTable({ rows, onSelect }) {
           </tr>
         </thead>
         <tbody>
-          {rows.map(r => (
+          {sortedRows.map(r => (
             <tr key={r.id}>
               <td>{r.id}</td>
               <td>{r.topic}</td>
