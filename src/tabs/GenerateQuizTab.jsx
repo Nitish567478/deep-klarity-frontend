@@ -38,7 +38,6 @@ export default function GenerateQuizTab() {
           value={num}
           onChange={(e) => setNum(Number(e.target.value))}
           min='1'
-          max='21'
           className="number-input"
         />
         <button className="generate-button" disabled={loading}>

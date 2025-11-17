@@ -23,42 +23,44 @@
 }
 
 .topic-input:focus {
-  border-color: #007bff;
+  border-color: #ff00b3;
   outline: none;
-  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+  box-shadow: 0 0 0 3px rgba(255, 0, 200, 0.25);
 }
 
 .number-input {
   width: 60px;
   padding: 10px;
-  border: 1px solid #ccc;
+  border: 2px solid #ccc;
   border-radius: 4px;
   text-align: center;
+  font-weight: bold;
   transition: border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
 .number-input:focus {
-  border-color: #007bff;
+  border-color: #ff00ae;
   outline: none;
-  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+  box-shadow: 0 0 0 3px rgba(255, 0, 179, 0.615);
 }
 
 .generate-button {
   padding: 10px 15px;
-  background-color: #007bff;
+  background-color: #ff00c3;
   color: white;
   border: none;
+  font-weight: bold;
   border-radius: 4px;
   cursor: pointer;
   transition: background-color 0.3s ease;
 }
 
 .generate-button:hover:not(:disabled) {
-  background-color: #0056b3;
+  background-color: #b30083;
 }
 
 .generate-button:disabled {
-  background-color: #a0c9ff;
+  background-color: #ffa0e1;
   cursor: not-allowed;
 }
 
